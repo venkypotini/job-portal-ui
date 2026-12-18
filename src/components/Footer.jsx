@@ -149,9 +149,21 @@ const Footer = () => {
                 <span className="relative z-10">Terms of Service</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a
+                tabIndex={0}
+                aria-describedby="cookie-policy-tooltip"
+                className="group relative cursor-help hover:text-white focus:text-white focus:outline-none transition-colors duration-300"
+              >
                 <span className="relative z-10">Cookie Policy</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                <span
+                  id="cookie-policy-tooltip"
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-3 w-72 -translate-x-1/2 rounded-lg border border-gray-700 bg-gray-800 px-4 py-3 text-left text-xs leading-relaxed text-gray-200 shadow-xl opacity-0 invisible translate-y-1 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus:opacity-100 group-focus:visible group-focus:translate-y-0 transition-all duration-200"
+                >
+                  🍪 We use cookies to keep you signed in, remember your preferences (like dark mode), and improve your experience. We don't use cookies for third-party advertising.
+                  <span className="absolute top-full left-1/2 -translate-x-1/2 border-8 border-transparent border-t-gray-800"></span>
+                </span>
               </a>
               <Link
                 to="/contact"
