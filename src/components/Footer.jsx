@@ -145,9 +145,21 @@ const Footer = () => {
                 <span className="relative z-10">Privacy Policy</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a
+                tabIndex={0}
+                aria-describedby="terms-of-service-tooltip"
+                className="group relative cursor-help hover:text-white focus:text-white focus:outline-none transition-colors duration-300"
+              >
                 <span className="relative z-10">Terms of Service</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                <span
+                  id="terms-of-service-tooltip"
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-3 w-72 -translate-x-1/2 rounded-lg border border-gray-700 bg-gray-800 px-4 py-3 text-left text-xs leading-relaxed text-gray-200 shadow-xl opacity-0 invisible translate-y-1 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus:opacity-100 group-focus:visible group-focus:translate-y-0 transition-all duration-200"
+                >
+                  📜 By using this portal, you agree to provide accurate profile and job information, treat other users respectfully, and not post misleading or fraudulent listings. Accounts that violate these terms may be suspended.
+                  <span className="absolute top-full left-1/2 -translate-x-1/2 border-8 border-transparent border-t-gray-800"></span>
+                </span>
               </a>
               <a
                 tabIndex={0}
